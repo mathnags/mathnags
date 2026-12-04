@@ -6,7 +6,7 @@ I build small products with LLMs and AI coding agents, and I'm currently doing t
 Before this, I tested IT controls for 10+ global clients at **KPMG**, prototyped CRM solutions at **Salesforce**, and wrangled SQL databases at **Cushman & Wakefield**.
 
 **What I'm working on**
-- 🎮 **Vértice**: a platform for amateur VALORANT tournaments (Node, React, PostgreSQL) · [verticetour.com.br](https://verticetour.com.br)
+- 🎮 **Vertice**: a platform for amateur VALORANT tournaments (Node, React, PostgreSQL) · [verticetour.com.br](https://verticetour.com.br)
 - 🖥️ **[Telão](https://github.com/mathnags/telao)**: low-latency screen sharing with friends over WebRTC (Electron, Windows)
 - 🩺 **[Tech Challenge](https://github.com/mathnags/tech-challenge)**: ML to support breast cancer diagnosis (FIAP, phase 1)
 
