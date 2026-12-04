@@ -1,3 +1,5 @@
+![Matheus Nagano: applied AI + data](assets/banner.svg)
+
 ### Hi, I'm Matheus 👋
 
 Data person turning into an **applied AI** builder, based in São Paulo 🇧🇷.
@@ -22,6 +24,11 @@ Before this, I tested IT controls for 10+ global clients at **KPMG**, prototyped
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
 
 Off screen: playing volleyball with friends (not well, but happily) 🏐. On screen: VALORANT and CS.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mathnags/mathnags/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mathnags/mathnags/output/snake.svg">
+</picture>
 
 🌐 [mathnags.github.io](https://mathnags.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/matheusnagano)
 
